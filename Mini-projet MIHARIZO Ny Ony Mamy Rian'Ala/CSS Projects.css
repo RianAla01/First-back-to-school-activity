@@ -1,0 +1,138 @@
+body {
+    background-color: #9BBF65
+}
+.projets-section {
+    padding: 60px 40px;
+    background: whitesmoke;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    max-width: 1000px;
+    margin: 50px auto;
+    font-family: cursive;
+}
+
+.section-title {
+    font-size: 2.4rem;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #222;
+    letter-spacing: 1px;
+    font-weight: 600;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #4b7808;
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+.block {
+    margin-bottom: 50px;
+}
+
+.block h3 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    color: #333;
+    border-left: 5px solid  #4b7808;
+    padding-left: 10px;
+}
+
+.videos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.video-card, .audio-card {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.07);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.video-card:hover, .audio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+video, audio {
+    width: 100%;
+    border-radius: 12px;
+}
+a{
+    font-family: cursive;
+}
+.button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    font-size: 12px;
+    background-color: #9BBF65;
+    color: black;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    line-height: 20px;
+    transition: background 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    
+}
+.button:hover{
+    background: #3d5f0b;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px  rgba(0, 0, 0, 0.3);
+}
+.button:active{
+    background: #9BBF65;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px  rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 1024px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .right {
+        width: 100%;
+    }
+
+    .about-image {
+        width: 300px;
+        height: 300px;
+    }
+
+    .name {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 20px;
+        padding: 5px 15px;
+    }
+
+    li {
+        font-size: 16px;
+    }
+
+    .button {
+        padding: 8px 18px;
+        font-size: 13px;
+    }
+}

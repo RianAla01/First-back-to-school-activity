@@ -1,0 +1,146 @@
+
+    body {
+        font-family: cursive;
+        background: #f5f5f5;
+        margin: 0;
+        padding: 0;
+    }
+
+    header h1 {
+        text-align: center;
+        padding: 40px 0;
+        margin: 0;
+        background: #9BBF65;
+        color: black;
+        letter-spacing: 2px;
+    }
+
+    .container {
+        width: 60%;
+        max-width: 700px;
+        margin: 40px auto;
+        background: white;
+        padding: 30px 40px;
+        border-radius: 10px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    label {
+        font-size: 16px;
+        font-weight: 600;
+        display: block;
+        margin-bottom: 8px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 15px;
+        margin-bottom: 20px;
+        transition: 0.2s;
+    }
+
+    input:focus, textarea:focus, select:focus {
+        border-color: #1f1f1f;
+        outline: none;
+    }
+
+    input[type="submit"] {
+        background: #9BBF65;
+        color: white;
+        padding: 12px 25px;
+        font-size: 16px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    input[type="submit"]:hover {
+        background: #3d5f0b;
+    }
+
+    .button {
+        display: inline-block;
+        margin: 20px 0 0 20px;
+        text-decoration: none;
+        padding: 10px 18px;
+        background: #1f1f1f;
+        color: white;
+        border-radius: 6px;
+        font-size: 14px;
+        transition: 0.2s;
+    }
+
+    .button:hover {
+        background: #333;
+    }
+
+    .button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 22px;
+    font-size: 14px;
+    background-color: #9BBF65;
+    border-radius: 15px;
+    color: black;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #3d5f0b;
+    transform: translateY(-3px);
+}
+
+.button:active {
+    transform: translateY(-1px);
+}
+
+@media (max-width: 1024px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .right {
+        width: 100%;
+    }
+
+    .about-image {
+        width: 300px;
+        height: 300px;
+    }
+
+    .name {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 20px;
+        padding: 5px 15px;
+    }
+
+    li {
+        font-size: 16px;
+    }
+
+    .button {
+        padding: 8px 18px;
+        font-size: 13px;
+    }
+}
